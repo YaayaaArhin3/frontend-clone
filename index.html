@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech Landing Page Clone</title>
+    <link href="styles.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .rounded-4xl { border-radius: 2rem; }
+    </style>
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+    <nav class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto border-b border-gray-100">
+        <div class="flex items-center gap-10">
+            <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold italic">C</div>
+            <div class="hidden lg:flex gap-8 text-sm font-semibold text-gray-700">
+                <a href="#" class="hover:text-blue-600">Cryptocurrencies</a>
+                <a href="#" class="hover:text-blue-600">Individuals</a>
+                <a href="#" class="hover:text-blue-600">Businesses</a>
+                <a href="#" class="hover:text-blue-600">Developers</a>
+                <a href="#" class="hover:text-blue-600">Company</a>
+            </div>
+        </div>
+        <div class="flex items-center gap-4" id="authContainer">
+            <a href="login.html" class="text-sm font-semibold px-4 py-2 hover:text-blue-600">Sign in</a>
+            <a href="register.html" class="bg-blue-600 text-white text-sm font-bold px-6 py-2.5 rounded-full hover:bg-blue-700 transition">Sign up</a>
+        </div>
+    </nav>
+
+    <header class="max-w-7xl mx-auto px-6 py-16 lg:py-24 flex flex-col lg:flex-row items-center gap-12">
+        <div class="lg:w-1/2 order-2 lg:order-1">
+            <div class="relative bg-blue-600 rounded-3xl p-8 aspect-square flex items-center justify-center">
+                <div class="bg-white rounded-2xl p-6 shadow-2xl w-full max-w-xs">
+                    <p class="text-xs text-gray-400 mb-1">Total Balance</p>
+                    <p class="text-2xl font-bold mb-6">$33,683.80</p>
+                    <div class="space-y-4">
+                        <div class="h-4 bg-gray-100 rounded w-full"></div>
+                        <div class="h-4 bg-gray-100 rounded w-3/4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="lg:w-1/2 order-1 lg:order-2">
+            <h1 class="text-5xl lg:text-7xl font-bold tracking-tight mb-6">The future of finance is here.</h1>
+            <p class="text-lg text-gray-600 mb-8 max-w-md">Trade crypto and more on a platform you can trust.</p>
+            <div class="flex flex-col sm:flex-row gap-3">
+                <input type="text" placeholder="name@email.com" class="border border-gray-300 p-4 rounded-lg flex-grow focus:outline-blue-600">
+                <button class="bg-blue-600 text-white px-10 py-4 rounded-lg font-bold">Sign up</button>
+            </div>
+            <p class="text-xs text-gray-400 mt-4 italic">Stocks and predictive features not available in your jurisdiction.</p>
+        </div>
+    </header>
+
+    <section class="bg-white py-20 px-6 max-w-7xl mx-auto flex flex-col lg:flex-row items-start justify-between gap-12">
+        <div class="lg:w-1/3">
+            <h2 class="text-4xl font-bold mb-6 leading-tight">Explore crypto like Bitcoin, Ethereum, and Dogecoin.</h2>
+            <p class="text-gray-500 mb-8">Simply and securely buy, sell, and manage hundreds of cryptocurrencies.</p>
+            <button class="bg-black text-white px-6 py-3 rounded-full font-bold text-sm">See more assets</button>
+        </div>
+        <div class="lg:w-1/2 w-full">
+            <div class="flex gap-4 mb-4">
+                <button id="btnAll" class="text-sm font-bold text-blue-600 border-b-2 border-blue-600 pb-1">All Assets</button>
+                <button id="btnGainers" class="text-sm font-bold text-gray-500 hover:text-gray-900 pb-1">Top Gainers</button>
+                <button id="btnNew" class="text-sm font-bold text-gray-500 hover:text-gray-900 pb-1">New Listings</button>
+            </div>
+            <div id="cryptoContainer" class="bg-white border border-gray-100 shadow-2xl rounded-3xl overflow-hidden min-h-[250px] flex flex-col justify-center">
+                <div class="p-6 text-center text-gray-500">Loading cryptocurrencies...</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-12 space-y-32">
+        <div class="flex flex-col lg:flex-row items-center gap-20">
+            <div class="lg:w-1/2 bg-gray-100 rounded-4xl p-10 h-96 flex items-center justify-center">
+                <div class="text-gray-400 font-bold uppercase tracking-widest text-sm">Chart Visualization Mock</div>
+            </div>
+            <div class="lg:w-1/2">
+                <h3 class="text-4xl font-bold mb-6">Powerful tools, designed for the advanced trader.</h3>
+                <p class="text-gray-600 mb-8">Powerful analytical tools with the safety and security of our platform.</p>
+                <button class="bg-black text-white px-8 py-3 rounded-full font-bold">Start trading</button>
+            </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row-reverse items-center gap-20">
+            <div class="lg:w-1/2 bg-blue-50 rounded-4xl p-10 h-96 flex items-center justify-center">
+                <div class="bg-white rounded-xl p-4 shadow-lg w-48 text-center font-bold">Zero Fees ✅</div>
+            </div>
+            <div class="lg:w-1/2">
+                <h3 class="text-4xl font-bold mb-6">Zero trading fees, more rewards.</h3>
+                <p class="text-gray-600 mb-8">Get more out of crypto with a membership. Zero trading fees, boosted rewards, and priority support.</p>
+                <button class="bg-black text-white px-8 py-3 rounded-full font-bold">Claim free trial</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-gray-100 mt-32 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12">
+            <div class="col-span-2 lg:col-span-1">
+                <div class="text-blue-600 font-bold text-3xl mb-6">C</div>
+                <div class="flex gap-4 text-gray-400">
+                    <span>𝕏</span> <span>📷</span> <span>💼</span>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Company</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li>About</li>
+                    <li>Careers</li>
+                    <li>Press</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Individuals</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li>Buy & Sell</li>
+                    <li>Earn Free Crypto</li>
+                    <li>Wallet</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Support</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li>Help Center</li>
+                    <li>Contact Us</li>
+                    <li>Status</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-20 pt-8 border-t border-gray-100 text-xs text-gray-400">
+            © 2026 Coinbase • Privacy • Terms
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Check Auth state
+            const userInfo = localStorage.getItem('userInfo');
+            const authContainer = document.getElementById('authContainer');
+            if (userInfo) {
+                authContainer.innerHTML = `
+                    <a href="profile.html" class="text-sm font-bold text-blue-600 px-4 py-2 hover:underline">Profile</a>
+                `;
+            }
+
+            // Crypto fetching
+            const cryptoContainer = document.getElementById('cryptoContainer');
+            const btnAll = document.getElementById('btnAll');
+            const btnGainers = document.getElementById('btnGainers');
+            const btnNew = document.getElementById('btnNew');
+
+            const renderCryptos = (cryptos) => {
+                if (cryptos.length === 0) {
+                    cryptoContainer.innerHTML = '<div class="p-6 text-center text-gray-500">No cryptocurrencies found.</div>';
+                    return;
+                }
+
+                cryptoContainer.innerHTML = cryptos.map(c => `
+                    <div class="p-6 border-b border-gray-50 flex justify-between items-center hover:bg-gray-50 cursor-pointer">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 font-bold">
+                                ${c.symbol.charAt(0).toUpperCase()}
+                            </div>
+                            <span class="font-bold">${c.name} <span class="text-gray-400 text-sm font-normal ml-1">${c.symbol.toUpperCase()}</span></span>
+                        </div>
+                        <div class="text-right">
+                            <p class="font-bold">$${c.price.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 6})}</p>
+                            <p class="${c.change24h >= 0 ? 'text-green-500' : 'text-red-500'} text-sm font-medium">
+                                ${c.change24h >= 0 ? '▲' : '▼'} ${Math.abs(c.change24h).toFixed(2)}%
+                            </p>
+                        </div>
+                    </div>
+                `).join('');
+            };
+
+            const fetchCryptos = async (endpoint) => {
+                cryptoContainer.innerHTML = '<div class="p-6 text-center text-gray-500">Loading cryptocurrencies...</div>';
+                try {
+                    const res = await fetch(`http://localhost:5000/api/crypto${endpoint}`);
+                    const data = await res.json();
+                    renderCryptos(data);
+                } catch (err) {
+                    cryptoContainer.innerHTML = '<div class="p-6 text-center text-red-500">Error loading data.</div>';
+                }
+            };
+
+            const setActiveBtn = (activeBtn) => {
+                [btnAll, btnGainers, btnNew].forEach(btn => {
+                    btn.classList.remove('text-blue-600', 'border-b-2', 'border-blue-600');
+                    btn.classList.add('text-gray-500');
+                });
+                activeBtn.classList.remove('text-gray-500');
+                activeBtn.classList.add('text-blue-600', 'border-b-2', 'border-blue-600');
+            };
+
+            btnAll.addEventListener('click', () => { setActiveBtn(btnAll); fetchCryptos(''); });
+            btnGainers.addEventListener('click', () => { setActiveBtn(btnGainers); fetchCryptos('/gainers'); });
+            btnNew.addEventListener('click', () => { setActiveBtn(btnNew); fetchCryptos('/new'); });
+
+            // Initial fetch
+            fetchCryptos('');
+        });
+    </script>
+</body>
+</html>
